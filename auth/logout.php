@@ -1,0 +1,4 @@
+<?php
+require_once __DIR__ . '/../includes/auth.php';
+Auth::logout();
+redirect('/index.php');

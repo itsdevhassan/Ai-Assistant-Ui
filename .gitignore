@@ -1,0 +1,10 @@
+.env
+storage_error.log
+uploads/images/*
+uploads/files/*
+uploads/avatars/*
+!uploads/images/.gitkeep
+!uploads/files/.gitkeep
+!uploads/avatars/.gitkeep
+.DS_Store
+Thumbs.db
